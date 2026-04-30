@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aliceblue;
+    background-size: initial;
+    background-repeat: no-repeat;
+    background-position: right;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: white;
+    font-family: "'Roboto', Helvetica, Arial, sans-serif:";
+}
+
+#info {
+    background-image: url(https://img.freepik.com/fotos-gratis/fundo-desfocado-e-abstrato-de-natal_58702-1731.jpg?semt=ais_hybrid&w=740&q=80);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px;
+    /* Espaço entre o texto e a borda */
+    margin-top: 40px;
+    /* Espaço fora da caixa */
+    border-radius: 10px;
+    /* Arredonda as quinas */
+    width: 50%;
+    margin:0 auto;
+}
+
+/*Criar regras para alterar a cor de fundo
+dos blocos header, main e footer */
+#info p {
+    text-align: center;
+    color: aliceblue;
+}
+main #info a {
+    color: white; 
+    background-color: red;
+    padding: 10px;
+    margin-top: 100px;
+    border-style: none;
+    border-radius: 7%;}
+#sobre {
+width: 50%;
+padding: 20px;             /* Espaço entre o texto e a borda */
+margin: 15px;              /* Espaço fora da caixa */
+border-radius: 8px;        /* Arredonda as quinas */
+box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
+margin:0 auto;
+margin-top: 15px;
+text-align: justify;
+}
+#programa{
+    width: 50%;
+    padding: 20px;             /* Espaço entre o texto e a borda */
+    margin: 15px;              /* Espaço fora da caixa */
+    border-radius: 8px;        /* Arredonda as quinas */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
+    margin:0 auto;
+    margin-top: 15px;
+    text-align: justify;
+}
+#palestrantes{
+    width: 50%;
+    padding: 20px;             /* Espaço entre o texto e a borda */
+    margin: 15px;              /* Espaço fora da caixa */
+    border-radius: 8px;        /* Arredonda as quinas */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
+    margin:0 auto;
+    margin-top: 15px;
+    text-align: justify;
+}
+
+nav li :hover{
+    background-color: rgb(3, 19, 3);
+}
+nav li{
+    display: inline;
+}
+header {
+    /*background-color: darkseagreen;*/
+    /*WIDTH - ALTERA A LARGURA DO ELEMENTO*/
+    text-align: center;
+    height: 150px;
+    width: 100%;
+    background-color: rgb(17, 68, 17);
+    color: white;
+    margin-bottom: 20px;}
+
+main {
+    text-align: center;
+}
+
+footer {
+    background-color:  rgb(18, 53, 18);
+    width: 100%;
+}
+
+
+nav {
+    /*TEXT-ALIGN - Alinhamento do texto*/
+    text-align: center;
+    margin-top: 20px;
+    height: 40px;
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+footer p {
+    color: rgb(201, 223, 243);
+    margin: 0 auto;
+    /*centraliza os elemento na horizontal*/
+    margin-top: 20px;
+    border-radius: 20px;
+}
