@@ -15,37 +15,29 @@ body {
 
 h1 {
     color: white;
-    font-family: "'Roboto', Helvetica, Arial, sans-serif:";
+    font-family: 'Roboto', Helvetica, Arial, sans-serif;
 }
 
 #info {
     padding: 20px;
-    /* Espaço entre o texto e a borda */
     margin: 0 auto;
-    /* Espaço fora da caixa */
-    border-radius: 10px;
-    /* Arredonda as quinas */
+    border-radius: 8px;
     width: 65%;
     background: linear-gradient(to right, #4CAF50, #e60000); /* Degradê da foto */
     color: white;
     height: 200px;
-    border-radius: 8px;
-    
+
     /* Centralização do Botão */
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: 15px;
 }
 
 #info h1 {
     font-size: 2rem;
-    margin-bottom: 15px;
 }
-
-
-/*Criar regras para alterar a cor de fundo
-dos blocos header, main e footer */
 #info p {
     text-align: center;
     color: aliceblue;
@@ -53,48 +45,40 @@ dos blocos header, main e footer */
 main #info a {
     color: white; 
     background-color: red;
-    padding: 10px;
-    margin-top: 9px;
+    padding: 10px 20px;
+    text-decoration: none;
     border-style: none;
-    border-radius: 7%;}
+    border-radius: 4px;
+}
 
 #sobre {
 width: 65%;
 padding: 20px;             /* Espaço entre o texto e a borda */
-margin: 15px;              /* Espaço fora da caixa */
 border-radius: 8px;        /* Arredonda as quinas */
 box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
 margin:0 auto;
-margin-top: 15px;
+margin: 15px auto;
 text-align: justify;
 }
 #programa{
     width: 65%;
     padding: 20px;             /* Espaço entre o texto e a borda */
-    margin: 15px;              /* Espaço fora da caixa */
     border-radius: 8px;        /* Arredonda as quinas */
     box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
-    margin:0 auto;
-    margin-top: 15px;
+    margin: 15px auto;
     text-align: justify;
 }
 #palestrantes{
     width: 65%;
     padding: 45px;             /* Espaço entre o texto e a borda */
-    margin: 0px;              /* Espaço fora da caixa */
     border-radius: 8px;        /* Arredonda as quinas */
     box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
-    margin:0 auto;
-    margin-top: 15px;
-    justify-content: center;
-    margin-top: 5px;
-    
+    margin: 15px auto;
 }
 #palestrantes article {
-    display: flexbox;
     border-left: 3px solid rgb(18, 87, 18);
 }
-nav li :hover{
+nav li:hover{
     background-color: rgb(3, 19, 3);
 }
 nav li{
@@ -126,6 +110,8 @@ main {
 footer {
     background-color:  rgb(18, 87, 18);
     width: 100%;
+    padding: 10px 0;
+    text-align: center;
 }
 
 
@@ -141,13 +127,12 @@ nav a {
     text-decoration: none;
     font-size: 18px;
     color: white;
+    padding: 5px 10px;
 }
 footer p {
     color: rgb(252, 252, 252);
     margin: 0 auto;
-    /*centraliza os elemento na horizontal*/
     margin-top: 20px;
-    border-radius: 20px;
 }
 #img1 {
     background-image: url(https://akamai.sscdn.co/tb/letras-blog/wp-content/uploads/2025/07/5b9d70f-gustavo-mioto.png);
@@ -158,10 +143,10 @@ footer p {
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 100%;
+    border-radius: 50%;
 }
 #img2 {
-    background-image: url(https://aloalobahia.com/wp-content/uploads/2025/10/anacastela13.jpeg);
+    background-image: url(https://veja.abril.com.br/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-16-at-20.30.30.jpeg?quality=70&strip=info&w=414&h=280&crop=1);
     background-size: cover;
     background-position: center;
     height: 250px;
@@ -169,7 +154,7 @@ footer p {
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 90%;
+    border-radius: 50%;
 }
 #img3{
     background-image: url(https://web.portalsucesso.com.br/wp-content/uploads/2024/02/z%C3%A9-felipe-13-fev24.png);
@@ -180,34 +165,41 @@ footer p {
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 100%;
+    border-radius: 50%;
 }
 #inscricao{
     width: 65%;
     padding: 20px;             /* Espaço entre o texto e a borda */
-    margin: 15px;              /* Espaço fora da caixa */
     border-radius: 8px;        /* Arredonda as quinas */
     box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Sombra suave */
-    margin:0 auto;
-    margin-top: 15px;
-    
+    margin: 15px auto;
 }
 .btn {
     background-color: #e60000;
     color: white;
+    justify-content: end;
+    border: none;
+    cursor: pointer;
 }
    .grid{
     display: flex;
    }
  
 #inscricao form{
-    display: flex;       /* Ativa o Flexbox */
+    display: flex;
+    flex-direction: column;
     gap: 15px;           /* Cria espaço entre os campos e o botão */
-   align-items: center;
-  
+    align-items: center;
+    flex-direction: row; /* Coloca a div na esquerda e o botão na direita */
+}
+#inscricao input{
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
 }
 #inscricao .btn {
-    padding: 12px 25px;
+    padding: 20px 15px;
+    border-radius: 4px;
 }
 
 main #info a:hover {
@@ -215,7 +207,12 @@ main #info a:hover {
     color: rgb(248, 248, 248);             /* Texto muda para amarelo */
     cursor: pointer;           /* Garante que apareça a "mãozinha" */
 }
-#palestrantes :hover{
+#palestrantes article:hover{
     background-color:#7aa37b;
-    transform: scale(1.1);
+    transform: scale(1.05);
 }
+#inscricao form div {
+    display: flex;
+    gap: 15px;   
+    width: 100%;
+    flex-direction: column;}
